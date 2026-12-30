@@ -1,12 +1,10 @@
 @import 'tailwindcss';
 
-/* Colours from anatomy atlases: arteries, veins and tissue on cool paper. */
 @theme {
   --color-paper: #e6edf0;
   --color-ink: #14243d;
   --color-red: #c4283f;
   --color-blue: #2a5696;
-  --color-gold: #e7b94c;
   --font-sans: 'Alegreya Sans', 'Trebuchet MS', sans-serif;
   --font-serif: 'Alegreya', Georgia, serif;
 }
@@ -23,5 +21,4 @@
 @layer components {
   .link { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
   .link:hover { text-decoration-thickness: 3px; }
-  .figure-label { font: italic 17px var(--font-serif); fill: var(--color-ink); }
 }

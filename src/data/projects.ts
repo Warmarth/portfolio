@@ -1,11 +1,10 @@
-import type { FigureName } from '../components/Figure'
-
 export type Project = {
   name: string
   summary: string
   detail: string
   tools: string[]
-  figure: FigureName
+  /** A picture of the real app, 1280 by 800, kept in public/screens. */
+  image: { src: string; alt: string }
   /**
    * The address of the running site. Leave it out until the project is online:
    * the "Open site" button appears by itself once this is filled in.
@@ -26,7 +25,7 @@ export const projects: Project[] = [
     detail:
       'You set the rules once. When pay arrives, they run in order, and every naira is written to a double-entry ledger whose entries must always add up to zero.',
     tools: ['Python', 'FastAPI', 'PostgreSQL', 'Next.js', 'Paystack'],
-    figure: 'paysplit',
+    image: { src: '/screens/paysplit.webp', alt: 'PaySplit home page with a preview of the salary dashboard' },
     liveUrl: 'https://paysplitapp.vercel.app',
     code: [{ label: 'View code', url: 'https://github.com/Warmarth/paysplit-api' }],
     videoUrl: 'https://drive.google.com/file/d/1eg1_PnbIs8n5KMqsZZspzAxX9hEuEQiv/view?usp=sharing',
@@ -38,7 +37,7 @@ export const projects: Project[] = [
     detail:
       'Organisers list events and guests carry a ticket that can be verified on entry. Built by a team of four. I worked on the frontend and integration.',
     tools: ['Next.js', 'React', 'Tailwind CSS', 'Solidity'],
-    figure: 'ticket',
+    image: { src: '/screens/cack-pass.webp', alt: 'CACK-Pass home page with a button to browse events' },
     liveUrl: 'https://cackpass.vercel.app',
     code: [{ label: 'View code', url: 'https://github.com/Warmarth/CACK-Pass' }],
   },
@@ -48,7 +47,7 @@ export const projects: Project[] = [
     detail:
       'Scores a project out of 100 from its chance of repayment and how well it uses resources. It supports the decision and never makes it. Built by a team of three at the 10Alytics Global Hackathon 2026. I built the app.',
     tools: ['Python', 'Streamlit', 'pandas', 'Plotly'],
-    figure: 'score',
+    image: { src: '/screens/greencredit.webp', alt: 'GreenCredit result showing a score of 90 out of 100 and its breakdown' },
     code: [{ label: 'View code', url: 'https://github.com/Hanan-shewakh/Greencredit' }],
     note: 'Hackathon prototype.',
   },
@@ -58,7 +57,7 @@ export const projects: Project[] = [
     detail:
       'Learners solve coding exercises, get feedback from an AI reviewer and earn points. Mentors set exercises and follow the learners they take on.',
     tools: ['Python', 'Flask', 'Next.js', 'TypeScript', 'Groq'],
-    figure: 'folio',
+    image: { src: '/screens/folio.webp', alt: 'Folio home page with a code review example' },
     code: [
       { label: 'View frontend code', url: 'https://github.com/Warmarth/folio_frontend' },
       { label: 'View backend code', url: 'https://github.com/Warmarth/folio' },
@@ -70,7 +69,7 @@ export const projects: Project[] = [
     detail:
       'Upload PDFs or Word files and ask in plain language. Answers come only from those files, with citations. If the answer is not there, it says so.',
     tools: ['Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'Next.js', 'Gemini'],
-    figure: 'document',
+    image: { src: '/screens/rag-word.webp', alt: 'RAG Word home page explaining upload, ask and check' },
     code: [{ label: 'View code', url: 'https://github.com/Warmarth/rag_word' }],
   },
   {
@@ -79,7 +78,7 @@ export const projects: Project[] = [
     detail:
       'Give it a file of sales records. A trained model forecasts demand, and an AI writer explains what the numbers mean in everyday language.',
     tools: ['Python', 'FastAPI', 'XGBoost', 'pandas', 'PostgreSQL', 'Groq'],
-    figure: 'forecast',
+    image: { src: '/screens/ai-business-analyser.webp', alt: 'The AI Business Analyser API page for uploading a sales file' },
     code: [{ label: 'View code', url: 'https://github.com/Warmarth/ai-business-analyser1' }],
   },
   {
@@ -88,7 +87,7 @@ export const projects: Project[] = [
     detail:
       'Patients pick an open slot and manage their bookings. The database allows one confirmed booking per slot, and a repeated request never books twice.',
     tools: ['Python', 'FastAPI', 'SQLAlchemy'],
-    figure: 'slots',
+    image: { src: '/screens/clinic-booking.webp', alt: 'Clinic Booking list of open appointment slots' },
     code: [{ label: 'View code', url: 'https://github.com/Warmarth/clinic-booking' }],
   },
   {
@@ -97,7 +96,7 @@ export const projects: Project[] = [
     detail:
       'Borrowers verify who they are, accept the terms and upload payment receipts. An admin confirms each one. The app keeps records and never handles the money itself.',
     tools: ['Go', 'PostgreSQL', 'React', 'TypeScript'],
-    figure: 'loan',
+    image: { src: '/screens/booker-ln.webp', alt: 'Booker LN dashboard with a sample loan and the amount owed' },
     code: [],
     note: 'The code for this one is private.',
   },

@@ -1,5 +1,5 @@
-import { Layers } from './components/Layers'
 import { ProjectEntry } from './components/ProjectEntry'
+import { Skills } from './components/Skills'
 import { history, profile } from './data/profile'
 import { projects } from './data/projects'
 
@@ -36,7 +36,7 @@ export default function App() {
               <a href={`mailto:${profile.email}`} className="link">Email me</a>
             </div>
           </div>
-          <Layers />
+          <Skills />
         </section>
 
         <section id="projects" className="scroll-mt-6">
@@ -46,7 +46,7 @@ export default function App() {
           ))}
         </section>
 
-        <section id="about" className="scroll-mt-6 border-t border-ink py-16 md:grid md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-x-16">
+        <section id="about" className="scroll-mt-6 border-t border-ink py-16 md:grid md:grid-cols-2 md:gap-x-16">
           <h2 className="text-5xl font-extrabold tracking-tight">About</h2>
           <div className="mt-6 max-w-[60ch] space-y-4 text-xl leading-relaxed md:mt-0">
             <p>

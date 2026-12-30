@@ -20,7 +20,7 @@ liveUrl: 'https://your-project.vercel.app',
 ```
 
 The "Open site" button appears by itself. To add a new project, copy an existing entry in the same file
-and choose one of the drawings in `src/components/Figure.tsx`.
+and put a 1280 by 800 picture of the app in `public/screens`.
 
 Your name, email and social links are in `src/data/profile.ts`.
 
