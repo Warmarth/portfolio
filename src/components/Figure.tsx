@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-export type FigureName = 'paysplit' | 'ticket' | 'folio' | 'document' | 'forecast' | 'slots' | 'loan'
+export type FigureName = 'paysplit' | 'ticket' | 'score' | 'folio' | 'document' | 'forecast' | 'slots' | 'loan'
 
 /** A leader line from a part of the drawing to its label. */
 function Label({ from, to, children, end }: {
@@ -52,6 +52,21 @@ const drawings: Record<FigureName, { title: string; art: ReactNode }> = {
         </g>
         <Label from={[88, 104]} to={[88, 44]}>event</Label>
         <Label from={[280, 152]} to={[280, 218]} end>code to scan</Label>
+      </>
+    ),
+  },
+  score: {
+    title: 'A score out of 100, 60 parts repayment and 40 parts resource use',
+    art: (
+      <>
+        <path d="M46.0 190.0A104 104 0 0 1 182.1 91.1" className="stroke-blue" strokeWidth="34" />
+        <path d="M182.1 91.1A104 104 0 0 1 254.0 190.0" className="stroke-gold" strokeWidth="34" />
+        <path d="M150 190L188 128" className="stroke-red" strokeWidth="6" strokeLinecap="round" />
+        <circle cx="150" cy="190" r="10" className="fill-red" />
+        <text x="46" y="220" textAnchor="middle" className="figure-label">0</text>
+        <text x="254" y="220" textAnchor="middle" className="figure-label">100</text>
+        <Label from={[96, 101]} to={[88, 48]}>repayment, 60</Label>
+        <Label from={[244, 145]} to={[266, 110]}>resources, 40</Label>
       </>
     ),
   },

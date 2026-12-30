@@ -43,6 +43,16 @@ export const projects: Project[] = [
     code: [{ label: 'View code', url: 'https://github.com/Warmarth/CACK-Pass' }],
   },
   {
+    name: 'GreenCredit',
+    summary: 'Helps a loan officer weigh up a small project, even when some facts are missing.',
+    detail:
+      'Scores a project out of 100 from its chance of repayment and how well it uses resources. It supports the decision and never makes it. Built by a team of three at the 10Alytics Global Hackathon 2026. I built the app.',
+    tools: ['Python', 'Streamlit', 'pandas', 'Plotly'],
+    figure: 'score',
+    code: [{ label: 'View code', url: 'https://github.com/Hanan-shewakh/Greencredit' }],
+    note: 'Hackathon prototype.',
+  },
+  {
     name: 'Folio',
     summary: 'A place for new developers to practise with a mentor.',
     detail:

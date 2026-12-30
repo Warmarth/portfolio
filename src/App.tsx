@@ -26,8 +26,8 @@ export default function App() {
               I studied human anatomy. Now I build software.
             </h1>
             <p className="mt-7 max-w-[46ch] text-xl leading-relaxed">
-              I’m {profile.name}, a software engineer focused on the backend. I work mostly in Python and
-              Go, and I can build the screens on top too.
+              I’m {profile.name}, a full-stack software engineer. I build Python and Go backends, and the
+              React and Next.js screens people use on top of them.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-lg">
               <a href="#projects" className="inline-flex min-h-12 items-center bg-ink px-5 font-medium text-paper hover:bg-blue">

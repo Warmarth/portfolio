@@ -5,7 +5,7 @@
 const layers = [
   {
     name: 'What people see',
-    tools: 'React, Next.js, TypeScript, Tailwind CSS',
+    tools: 'React, Next.js, TypeScript, Tailwind CSS, Streamlit',
   },
   {
     name: 'What does the work',
