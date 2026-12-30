@@ -98,6 +98,7 @@ export const projects: Project[] = [
       'Borrowers verify who they are, accept the terms and upload payment receipts. An admin confirms each one. The app keeps records and never handles the money itself.',
     tools: ['Go', 'PostgreSQL', 'React', 'TypeScript'],
     image: { src: '/screens/booker-ln.webp', alt: 'Booker LN dashboard with a sample loan and the amount owed' },
+    liveUrl: 'https://booker-loan-fn.onrender.com',
     code: [],
     note: 'The code for this one is private.',
   },

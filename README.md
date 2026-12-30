@@ -18,7 +18,7 @@ people use on top of them.
 | **RAG Word** | Answers questions from your documents and cites the page. | Python, FastAPI, pgvector, Next.js | [Code](https://github.com/Warmarth/rag_word) |
 | **AI Business Analyser** | Turns past sales into a forecast and a plain explanation. | Python, FastAPI, XGBoost | [Code](https://github.com/Warmarth/ai-business-analyser1) |
 | **Clinic Booking** | Books clinic appointments without double bookings. | Python, FastAPI, SQLAlchemy | [Code](https://github.com/Warmarth/clinic-booking) |
-| **Booker LN** | Keeps the record of a loan, from request to final payment. | Go, PostgreSQL, React, TypeScript | Private code |
+| **Booker LN** | Keeps the record of a loan, from request to final payment. | Go, PostgreSQL, React, TypeScript | [Site](https://booker-loan-fn.onrender.com), private code |
 
 ## How this site is built
 
