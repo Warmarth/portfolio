@@ -58,6 +58,7 @@ export const projects: Project[] = [
       'Learners solve coding exercises, get feedback from an AI reviewer and earn points. Mentors set exercises and follow the learners they take on.',
     tools: ['Python', 'Flask', 'Next.js', 'TypeScript', 'Groq'],
     image: { src: '/screens/folio.webp', alt: 'Folio home page with a code review example' },
+    liveUrl: 'https://folio-frontend-chi.vercel.app',
     code: [
       { label: 'View frontend code', url: 'https://github.com/Warmarth/folio_frontend' },
       { label: 'View backend code', url: 'https://github.com/Warmarth/folio' },
