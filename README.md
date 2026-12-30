@@ -26,7 +26,7 @@ React, TypeScript, Tailwind CSS and Vite. It's a static site, so it needs no ser
 
 ## Run it on your computer
 
-You need [Node.js](https://nodejs.org) 22.12 or newer.
+You need [Node.js](https://nodejs.org) 22.13 or newer.
 
 ```bash
 git clone https://github.com/Warmarth/portfolio.git
