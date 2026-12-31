@@ -55,9 +55,9 @@ export const projects: Project[] = [
     name: 'Folio',
     summary: 'A place for new developers to practise with a mentor.',
     detail:
-      'Learners solve coding exercises, get feedback from an AI reviewer and earn points. Mentors set exercises and follow the learners they take on.',
-    tools: ['Python', 'Flask', 'Next.js', 'TypeScript', 'Groq'],
-    image: { src: '/screens/folio.webp', alt: 'Folio home page with a code review example' },
+      'Learners solve coding exercises, get feedback from an AI reviewer and earn points. Mentors set exercises, review the code and chat with the learners they take on.',
+    tools: ['Python', 'Flask', 'PostgreSQL', 'Next.js', 'TypeScript', 'Groq'],
+    image: { src: '/screens/folio.webp', alt: 'A learner\'s code on Folio with feedback from their mentor' },
     liveUrl: 'https://folio-frontend-chi.vercel.app',
     code: [
       { label: 'View frontend code', url: 'https://github.com/Warmarth/folio_frontend' },
@@ -95,9 +95,9 @@ export const projects: Project[] = [
     name: 'Booker LN',
     summary: 'Keeps the record of a loan, from request to final payment.',
     detail:
-      'Borrowers verify who they are, accept the terms and upload payment receipts. An admin confirms each one. The app keeps records and never handles the money itself.',
+      'Borrowers verify who they are, accept the terms and upload payment receipts. An admin confirms each one, and both sides are notified at every step. The app keeps records and never handles the money itself.',
     tools: ['Go', 'PostgreSQL', 'React', 'TypeScript'],
-    image: { src: '/screens/booker-ln.webp', alt: 'Booker LN dashboard with a sample loan and the amount owed' },
+    image: { src: '/screens/booker-ln.webp', alt: 'Booker LN dashboard with a sample loan, the amount owed and the latest notifications' },
     liveUrl: 'https://booker-loan-fn.onrender.com',
     code: [],
     note: 'The code for this one is private.',
