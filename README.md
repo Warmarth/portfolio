@@ -14,7 +14,7 @@ people use on top of them.
 | **PaySplit** | Splits a salary into savings and transfers when it lands. Demo only, no real money moves. | Python, FastAPI, PostgreSQL, Next.js | [Site](https://paysplitapp.vercel.app), [code](https://github.com/Warmarth/paysplit-api) |
 | **CACK-Pass** | Event tickets that can be checked at the door. Team project. | Next.js, React, Solidity | [Site](https://cackpass.vercel.app), [code](https://github.com/Warmarth/CACK-Pass) |
 | **GreenCredit** | Helps a loan officer weigh up a small project. Team hackathon prototype. | Python, Streamlit, pandas | [Code](https://github.com/Hanan-shewakh/Greencredit) |
-| **Folio** | A place for new developers to practise with a mentor. | Python, Flask, Next.js, TypeScript | [Site](https://folio-frontend-chi.vercel.app), [frontend](https://github.com/Warmarth/folio_frontend), [backend](https://github.com/Warmarth/folio) |
+| **Folio** | A place for new developers to practise with a mentor. | Python, Flask, PostgreSQL, Next.js, TypeScript | [Site](https://folio-frontend-chi.vercel.app), [frontend](https://github.com/Warmarth/folio_frontend), [backend](https://github.com/Warmarth/folio) |
 | **RAG Word** | Answers questions from your documents and cites the page. | Python, FastAPI, pgvector, Next.js | [Code](https://github.com/Warmarth/rag_word) |
 | **AI Business Analyser** | Turns past sales into a forecast and a plain explanation. | Python, FastAPI, XGBoost | [Code](https://github.com/Warmarth/ai-business-analyser1) |
 | **Clinic Booking** | Books clinic appointments without double bookings. | Python, FastAPI, SQLAlchemy | [Code](https://github.com/Warmarth/clinic-booking) |
