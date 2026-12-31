@@ -33,6 +33,7 @@ export default function App() {
               <a href="#projects" className="inline-flex min-h-12 items-center bg-ink px-5 font-medium text-paper hover:bg-blue">
                 See my projects
               </a>
+              <a href={profile.cv} download className="link">Download my CV</a>
               <a href={`mailto:${profile.email}`} className="link">Email me</a>
             </div>
           </div>
@@ -73,6 +74,7 @@ export default function App() {
           {profile.email}
         </a>
         <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-xl">
+          <li><a className="link" href={profile.cv} download>Download my CV</a></li>
           {profile.links.map(({ label, url }) => (
             <li key={label}><a className="link" href={url}>{label}</a></li>
           ))}

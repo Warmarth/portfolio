@@ -1,5 +1,7 @@
 # Godson Ibeaka: portfolio
 
+**Live site: https://portfolio-teal-sigma-77.vercel.app**
+
 My portfolio site. It shows the projects I've built, with links to try them and read the code.
 
 I'm a full-stack software engineer. I build Python and Go backends, and the React and Next.js screens
@@ -50,6 +52,7 @@ Open the address it prints, usually http://localhost:5173.
 | --- | --- |
 | Projects and their links | `src/data/projects.ts` |
 | Name, email, social links and work history | `src/data/profile.ts` |
+| CV that visitors download | `public/Godson-Ibeaka-CV.pdf` (keep the name) |
 | Project pictures | `public/screens/` |
 | Introduction and About text | `src/App.tsx` |
 | List of tools | `src/components/Skills.tsx` |
