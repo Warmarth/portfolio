@@ -2,6 +2,7 @@
 export const profile = {
   name: 'Godson Ibeaka',
   email: 'godsonibeaka@gmail.com',
+  cv: '/Godson-Ibeaka-CV.pdf', // in the public folder
   links: [
     { label: 'GitHub', url: 'https://github.com/Warmarth' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/ibeaka-sombinyerechukwu-29782823b' },
