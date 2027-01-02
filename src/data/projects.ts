@@ -71,6 +71,7 @@ export const projects: Project[] = [
       'Upload PDFs or Word files and ask in plain language. Answers come only from those files, with citations. If the answer is not there, it says so.',
     tools: ['Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'Next.js', 'Gemini'],
     image: { src: '/screens/rag-word.webp', alt: 'RAG Word home page explaining upload, ask and check' },
+    liveUrl: 'https://rag-word.vercel.app',
     code: [{ label: 'View code', url: 'https://github.com/Warmarth/rag_word' }],
   },
   {
